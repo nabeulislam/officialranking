@@ -48,6 +48,42 @@
     <!-- end custom head snippets -->
 
   <link rel="stylesheet" crossorigin href="./assets/style-BAgyQouN.css">
+  <style>
+    .archive-legend {
+        margin-top: 2rem;
+        padding: 1.25rem 1.5rem;
+        border: 1px solid #d0d7de;
+        border-radius: 6px;
+        background: #f6f8fa;
+    }
+    .archive-legend h2 { margin: 0 0 .35rem; font-size: 1.15rem; }
+    .archive-legend p { margin: 0 0 .9rem; color: #57606a; }
+    .archive-legend-list {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+        gap: .55rem 1rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+    .archive-legend-item { display: flex; align-items: flex-start; gap: .55rem; }
+    .archive-legend-swatch {
+        width: 1rem;
+        height: 1rem;
+        flex: 0 0 auto;
+        margin-top: .2rem;
+        border: 1px solid #8c959f;
+        border-radius: 2px;
+    }
+    .archive-legend-item strong { display: block; }
+    .archive-legend-item small { color: #57606a; }
+    .legend-gold { background: #ffee55; }
+    .legend-silver { background: #cccccc; }
+    .legend-bronze { background: #b87838; }
+    .legend-purple { background: #b197fa; }
+    .legend-blue { background: #357abd; }
+    .legend-red { background: #d9534f; }
+  </style>
 </head>
 <body>
 <div class="container-lg px-3 my-5 markdown-body">
@@ -57,6 +93,8 @@
 
     <p>An archive of BdOI contests in the CMS ranking format.</p>
 
+    <h2>BdOI Rounds 1, 2, 3 &amp; 4</h2>
+
     <!-- CONTEST_LIST_START -->
     <ul>
         <li><a href="bdoids-round-1/">BdOI Round 1</a></li>
@@ -65,6 +103,19 @@
         <li><a href="bdoi-practice-round-4/">BdOI Practice Round 4</a></li>
     </ul>
     <!-- CONTEST_LIST_END -->
+
+    <section class="archive-legend" aria-labelledby="archive-legend-title">
+        <h2 id="archive-legend-title">Scoreboard color guide</h2>
+        <p>These colors explain the rank/status cells used on the contest pages.</p>
+        <ul class="archive-legend-list">
+            <li class="archive-legend-item"><span class="archive-legend-swatch legend-gold" aria-hidden="true"></span><span><strong>Gold</strong><small>220+ points; official gold medal</small></span></li>
+            <li class="archive-legend-item"><span class="archive-legend-swatch legend-silver" aria-hidden="true"></span><span><strong>Silver</strong><small>145–219 points; official silver medal</small></span></li>
+            <li class="archive-legend-item"><span class="archive-legend-swatch legend-bronze" aria-hidden="true"></span><span><strong>Bronze</strong><small>119–144 points; official bronze medal</small></span></li>
+            <li class="archive-legend-item"><span class="archive-legend-swatch legend-purple" aria-hidden="true"></span><span><strong>Purple</strong><small>Honourable mention</small></span></li>
+            <li class="archive-legend-item"><span class="archive-legend-swatch legend-red" aria-hidden="true"></span><span><strong>Red</strong><small>Cheater / disqualified entry; score may be zeroed</small></span></li>
+            <li class="archive-legend-item"><span class="archive-legend-swatch legend-blue" aria-hidden="true"></span><span><strong>Blue</strong><small>Unofficial; deprecated status, not an official medal</small></span></li>
+        </ul>
+    </section>
 
 
     <div class="footer border-top border-gray-light mt-5 pt-3 text-right text-gray">

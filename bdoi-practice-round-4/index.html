@@ -40,6 +40,53 @@
       <link rel="modulepreload" crossorigin href="../assets/raphael-Bo-UUEDr.js">
       <link rel="modulepreload" crossorigin href="../assets/index-DudIpWoj.js">
       <link rel="stylesheet" crossorigin href="../assets/index-CQmaVEaK.css">
+      <style>
+        #ColorLegend {
+          max-width: 340px;
+          margin: 12px auto 4px;
+          padding: 10px 12px;
+          border: 1px solid #b4b4b8;
+          border-radius: 4px;
+          background: #fafafa;
+          color: #333;
+          font-size: 11px;
+          line-height: 1.35;
+        }
+        #ColorLegend_title {
+          margin-bottom: 7px;
+          font-weight: 700;
+          text-align: center;
+        }
+        #ColorLegend_list {
+          display: grid;
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+          gap: 6px 9px;
+          margin: 0;
+          padding: 0;
+          list-style: none;
+        }
+        #ColorLegend_list li { display: flex; align-items: flex-start; gap: 5px; }
+        #ColorLegend_list strong { display: block; }
+        #ColorLegend_list small { display: block; color: #666; }
+        .ColorLegend_swatch {
+          width: 11px;
+          height: 11px;
+          flex: 0 0 auto;
+          margin-top: 2px;
+          border: 1px solid #777;
+          border-radius: 2px;
+        }
+        .ColorLegend_gold { background: #fe5; }
+        .ColorLegend_silver { background: #ccc; }
+        .ColorLegend_bronze { background: #b87838; }
+        .ColorLegend_purple { background: #b197fa; }
+        .ColorLegend_blue { background: #357abd; }
+        .ColorLegend_red { background: #d9534f; }
+        @media (max-width: 640px) {
+          #ColorLegend { max-width: none; margin-inline: 8px; }
+          #ColorLegend_list { grid-template-columns: 1fr; }
+        }
+      </style>
     </head>
     <body>
         <div id="OuterFrame">
@@ -135,6 +182,17 @@
             </div>
             <div id="SidePanel">
                 <div id="Overview"></div>
+                <section id="ColorLegend" aria-labelledby="ColorLegend_title">
+                    <div id="ColorLegend_title">Rank color guide</div>
+                    <ul id="ColorLegend_list">
+                        <li><span class="ColorLegend_swatch ColorLegend_gold" aria-hidden="true"></span><span><strong>Gold</strong><small>220+ points; official gold</small></span></li>
+                        <li><span class="ColorLegend_swatch ColorLegend_silver" aria-hidden="true"></span><span><strong>Silver</strong><small>145–219 points; official silver</small></span></li>
+                        <li><span class="ColorLegend_swatch ColorLegend_bronze" aria-hidden="true"></span><span><strong>Bronze</strong><small>119–144 points; official bronze</small></span></li>
+                        <li><span class="ColorLegend_swatch ColorLegend_purple" aria-hidden="true"></span><span><strong>Purple</strong><small>Honourable mention</small></span></li>
+                        <li><span class="ColorLegend_swatch ColorLegend_red" aria-hidden="true"></span><span><strong>Red</strong><small>Cheater / disqualified; score may be zeroed</small></span></li>
+                        <li><span class="ColorLegend_swatch ColorLegend_blue" aria-hidden="true"></span><span><strong>Blue</strong><small>Unofficial; deprecated, not an official medal</small></span></li>
+                    </ul>
+                </section>
                 <div style="color: #999; text-align: center; font-size: 12px; padding-top: 5px;">
                     Powered by <a style="color: #00A3DA; text-decoration: none;" href="https://cms-dev.github.io/" target="_blank">CMS</a>
                 </div>
