@@ -181,11 +181,6 @@
       "l_name": "Chakraborty",
       "team": "BGD"
     },
-    "BGD119": {
-      "f_name": "Tahjibul",
-      "l_name": "islam Robi",
-      "team": "BGD"
-    },
     "BGD3": {
       "f_name": "Tahjibul",
       "l_name": "islam Robi",
@@ -324,11 +319,6 @@
     "BGD73": {
       "f_name": "Ryan",
       "l_name": "Nafis",
-      "team": "BGD"
-    },
-    "BG8": {
-      "f_name": "Smita",
-      "l_name": "Sarkar",
       "team": "BGD"
     },
     "BGD8": {
@@ -1993,7 +1983,6 @@
         ]
       }
     ],
-    "BGD119": [],
     "BGD3": [
       {
         "user": "BGD3",
@@ -3107,7 +3096,6 @@
         ]
       }
     ],
-    "BG8": [],
     "BGD142": [],
     "BGD8": [],
     "BGD12": [

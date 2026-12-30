@@ -255,23 +255,6 @@
     "award": ""
   },
   {
-    "username": "BG8",
-    "first_name": "Smita",
-    "last_name": "Sarkar",
-    "full_name": "Smita Sarkar",
-    "team": "BGD",
-    "scores": {
-      "stars": 0,
-      "nand": 0,
-      "prison": 0
-    },
-    "total": 0,
-    "is_cheater": false,
-    "is_unofficial": false,
-    "rank": 16,
-    "award": ""
-  },
-  {
     "username": "BGD100",
     "first_name": "Tahsin",
     "last_name": "Siyam",
@@ -285,7 +268,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 17,
+    "rank": 16,
     "award": ""
   },
   {
@@ -302,7 +285,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 18,
+    "rank": 17,
     "award": ""
   },
   {
@@ -319,7 +302,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 19,
+    "rank": 18,
     "award": ""
   },
   {
@@ -336,7 +319,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 20,
+    "rank": 19,
     "award": ""
   },
   {
@@ -353,7 +336,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 21,
+    "rank": 20,
     "award": ""
   },
   {
@@ -370,7 +353,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 22,
+    "rank": 21,
     "award": ""
   },
   {
@@ -387,7 +370,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 23,
+    "rank": 22,
     "award": ""
   },
   {
@@ -404,24 +387,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 24,
-    "award": ""
-  },
-  {
-    "username": "BGD119",
-    "first_name": "Tahjibul",
-    "last_name": "islam Robi",
-    "full_name": "Tahjibul islam Robi",
-    "team": "BGD",
-    "scores": {
-      "stars": 0,
-      "nand": 0,
-      "prison": 0
-    },
-    "total": 0,
-    "is_cheater": false,
-    "is_unofficial": false,
-    "rank": 25,
+    "rank": 23,
     "award": ""
   },
   {
@@ -438,7 +404,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 26,
+    "rank": 24,
     "award": ""
   },
   {
@@ -455,7 +421,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 27,
+    "rank": 25,
     "award": ""
   },
   {
@@ -472,7 +438,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 28,
+    "rank": 26,
     "award": ""
   },
   {
@@ -489,7 +455,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 29,
+    "rank": 27,
     "award": ""
   },
   {
@@ -506,7 +472,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 30,
+    "rank": 28,
     "award": ""
   },
   {
@@ -523,7 +489,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 31,
+    "rank": 29,
     "award": ""
   },
   {
@@ -540,7 +506,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 32,
+    "rank": 30,
     "award": ""
   },
   {
@@ -557,7 +523,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 33,
+    "rank": 31,
     "award": ""
   },
   {
@@ -574,7 +540,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 34,
+    "rank": 32,
     "award": ""
   },
   {
@@ -591,7 +557,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 35,
+    "rank": 33,
     "award": ""
   },
   {
@@ -608,7 +574,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 36,
+    "rank": 34,
     "award": ""
   },
   {
@@ -625,7 +591,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 37,
+    "rank": 35,
     "award": ""
   },
   {
@@ -642,7 +608,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 38,
+    "rank": 36,
     "award": ""
   },
   {
@@ -659,7 +625,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 39,
+    "rank": 37,
     "award": ""
   },
   {
@@ -676,7 +642,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 40,
+    "rank": 38,
     "award": ""
   },
   {
@@ -693,7 +659,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 41,
+    "rank": 39,
     "award": ""
   },
   {
@@ -710,7 +676,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 42,
+    "rank": 40,
     "award": ""
   },
   {
@@ -727,7 +693,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 43,
+    "rank": 41,
     "award": ""
   },
   {
@@ -744,7 +710,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 44,
+    "rank": 42,
     "award": ""
   },
   {
@@ -761,7 +727,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 45,
+    "rank": 43,
     "award": ""
   },
   {
@@ -778,7 +744,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 46,
+    "rank": 44,
     "award": ""
   },
   {
@@ -795,7 +761,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 47,
+    "rank": 45,
     "award": ""
   },
   {
@@ -812,7 +778,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 48,
+    "rank": 46,
     "award": ""
   },
   {
@@ -829,7 +795,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 49,
+    "rank": 47,
     "award": ""
   },
   {
@@ -846,7 +812,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 50,
+    "rank": 48,
     "award": ""
   },
   {
@@ -863,7 +829,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 51,
+    "rank": 49,
     "award": ""
   },
   {
@@ -880,7 +846,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 52,
+    "rank": 50,
     "award": ""
   },
   {
@@ -897,7 +863,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 53,
+    "rank": 51,
     "award": ""
   },
   {
@@ -914,7 +880,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 54,
+    "rank": 52,
     "award": ""
   },
   {
@@ -931,7 +897,7 @@
     "total": 0,
     "is_cheater": false,
     "is_unofficial": false,
-    "rank": 55,
+    "rank": 53,
     "award": ""
   }
 ]
