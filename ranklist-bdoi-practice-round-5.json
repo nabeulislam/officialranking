@@ -1,0 +1,937 @@
+[
+  {
+    "username": "CHN1",
+    "first_name": "Wistfully",
+    "last_name": "Wistfully",
+    "full_name": "Wistfully Wistfully",
+    "team": "CHN",
+    "scores": {
+      "stars": 100,
+      "nand": 100,
+      "prison": 100
+    },
+    "total": 300,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 1,
+    "award": "gold"
+  },
+  {
+    "username": "INT1",
+    "first_name": "qqrnt",
+    "last_name": "qqrnt",
+    "full_name": "qqrnt qqrnt",
+    "team": "INT",
+    "scores": {
+      "stars": 100,
+      "nand": 100,
+      "prison": 100
+    },
+    "total": 300,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 2,
+    "award": "gold"
+  },
+  {
+    "username": "BGD103",
+    "first_name": "Sameer Mohammed",
+    "last_name": "Showkat",
+    "full_name": "Sameer Mohammed Showkat",
+    "team": "BGD",
+    "scores": {
+      "stars": 100,
+      "nand": 100,
+      "prison": 79.09
+    },
+    "total": 279.09,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 3,
+    "award": "gold"
+  },
+  {
+    "username": "BGD13",
+    "first_name": "Fahmid",
+    "last_name": "Hasan",
+    "full_name": "Fahmid Hasan",
+    "team": "BGD",
+    "scores": {
+      "stars": 100,
+      "nand": 100,
+      "prison": 15
+    },
+    "total": 215,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 4,
+    "award": "silver"
+  },
+  {
+    "username": "BGD1",
+    "first_name": "Mohammed",
+    "last_name": "Marzuq Rahman",
+    "full_name": "Mohammed Marzuq Rahman",
+    "team": "BGD",
+    "scores": {
+      "stars": 100,
+      "nand": 70,
+      "prison": 0
+    },
+    "total": 170,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 5,
+    "award": "silver"
+  },
+  {
+    "username": "BGD11",
+    "first_name": "Md",
+    "last_name": "Jubayer Hossain Jisan",
+    "full_name": "Md Jubayer Hossain Jisan",
+    "team": "BGD",
+    "scores": {
+      "stars": 100,
+      "nand": 70,
+      "prison": 0
+    },
+    "total": 170,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 6,
+    "award": "silver"
+  },
+  {
+    "username": "BGD3",
+    "first_name": "Tahjibul",
+    "last_name": "islam Robi",
+    "full_name": "Tahjibul islam Robi",
+    "team": "BGD",
+    "scores": {
+      "stars": 100,
+      "nand": 70,
+      "prison": 0
+    },
+    "total": 170,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 7,
+    "award": "silver"
+  },
+  {
+    "username": "BGD81",
+    "first_name": "Mohammad",
+    "last_name": "Yeasin Arafat Mahi",
+    "full_name": "Mohammad Yeasin Arafat Mahi",
+    "team": "BGD",
+    "scores": {
+      "stars": 100,
+      "nand": 70,
+      "prison": 0
+    },
+    "total": 170,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 8,
+    "award": "silver"
+  },
+  {
+    "username": "BGD50",
+    "first_name": "Md",
+    "last_name": "Tamzid Alahi",
+    "full_name": "Md Tamzid Alahi",
+    "team": "BGD",
+    "scores": {
+      "stars": 40,
+      "nand": 70,
+      "prison": 23.310000000000002
+    },
+    "total": 133.31,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 9,
+    "award": "bronze"
+  },
+  {
+    "username": "BGD14",
+    "first_name": "Jahin",
+    "last_name": "Ahnaf",
+    "full_name": "Jahin Ahnaf",
+    "team": "BGD",
+    "scores": {
+      "stars": 22,
+      "nand": 70,
+      "prison": 15
+    },
+    "total": 107,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 10,
+    "award": "bronze"
+  },
+  {
+    "username": "BGD12",
+    "first_name": "Raif",
+    "last_name": "Hasan",
+    "full_name": "Raif Hasan",
+    "team": "BGD",
+    "scores": {
+      "stars": 100,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 100,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 11,
+    "award": ""
+  },
+  {
+    "username": "BGD130",
+    "first_name": "Arefin",
+    "last_name": "Akanda",
+    "full_name": "Arefin Akanda",
+    "team": "BGD",
+    "scores": {
+      "stars": 100,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 100,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 12,
+    "award": ""
+  },
+  {
+    "username": "BGD6",
+    "first_name": "Shams",
+    "last_name": "Arefin Kolpo",
+    "full_name": "Shams Arefin Kolpo",
+    "team": "BGD",
+    "scores": {
+      "stars": 100,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 100,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 13,
+    "award": ""
+  },
+  {
+    "username": "BGD73",
+    "first_name": "Ryan",
+    "last_name": "Nafis",
+    "full_name": "Ryan Nafis",
+    "team": "BGD",
+    "scores": {
+      "stars": 22,
+      "nand": 70,
+      "prison": 0
+    },
+    "total": 92,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 14,
+    "award": ""
+  },
+  {
+    "username": "BGD67",
+    "first_name": "Shakhawat",
+    "last_name": "ibna hossain Ramin",
+    "full_name": "Shakhawat ibna hossain Ramin",
+    "team": "BGD",
+    "scores": {
+      "stars": 40,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 40,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 15,
+    "award": ""
+  },
+  {
+    "username": "BG8",
+    "first_name": "Smita",
+    "last_name": "Sarkar",
+    "full_name": "Smita Sarkar",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 16,
+    "award": ""
+  },
+  {
+    "username": "BGD100",
+    "first_name": "Tahsin",
+    "last_name": "Siyam",
+    "full_name": "Tahsin Siyam",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 17,
+    "award": ""
+  },
+  {
+    "username": "BGD108",
+    "first_name": "Rauf",
+    "last_name": "Muhtadi",
+    "full_name": "Rauf Muhtadi",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 18,
+    "award": ""
+  },
+  {
+    "username": "BGD112",
+    "first_name": "Tasauf",
+    "last_name": "Islam",
+    "full_name": "Tasauf Islam",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 19,
+    "award": ""
+  },
+  {
+    "username": "BGD113",
+    "first_name": "Adib",
+    "last_name": "Iqbal",
+    "full_name": "Adib Iqbal",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 20,
+    "award": ""
+  },
+  {
+    "username": "BGD114",
+    "first_name": "ROHAN",
+    "last_name": "ROHAN",
+    "full_name": "ROHAN ROHAN",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 21,
+    "award": ""
+  },
+  {
+    "username": "BGD115",
+    "first_name": "Humayra",
+    "last_name": "Afia",
+    "full_name": "Humayra Afia",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 22,
+    "award": ""
+  },
+  {
+    "username": "BGD116",
+    "first_name": "Pollob",
+    "last_name": "Ray",
+    "full_name": "Pollob Ray",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 23,
+    "award": ""
+  },
+  {
+    "username": "BGD117",
+    "first_name": "Mahamaya",
+    "last_name": "Chakraborty",
+    "full_name": "Mahamaya Chakraborty",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 24,
+    "award": ""
+  },
+  {
+    "username": "BGD119",
+    "first_name": "Tahjibul",
+    "last_name": "islam Robi",
+    "full_name": "Tahjibul islam Robi",
+    "team": null,
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 25,
+    "award": ""
+  },
+  {
+    "username": "BGD120",
+    "first_name": "Korobi",
+    "last_name": "Korobi",
+    "full_name": "Korobi Korobi",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 26,
+    "award": ""
+  },
+  {
+    "username": "BGD121",
+    "first_name": "Mubin",
+    "last_name": "Muhammad",
+    "full_name": "Mubin Muhammad",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 27,
+    "award": ""
+  },
+  {
+    "username": "BGD122",
+    "first_name": "Al",
+    "last_name": "Kayes Rifat",
+    "full_name": "Al Kayes Rifat",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 28,
+    "award": ""
+  },
+  {
+    "username": "BGD123",
+    "first_name": "Md.",
+    "last_name": "Mehedi Hasan Rafy",
+    "full_name": "Md. Mehedi Hasan Rafy",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 29,
+    "award": ""
+  },
+  {
+    "username": "BGD125",
+    "first_name": "Masudul",
+    "last_name": "Hasan",
+    "full_name": "Masudul Hasan",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 30,
+    "award": ""
+  },
+  {
+    "username": "BGD127",
+    "first_name": "wasif",
+    "last_name": "jamil",
+    "full_name": "wasif jamil",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 31,
+    "award": ""
+  },
+  {
+    "username": "BGD129",
+    "first_name": "shajidul",
+    "last_name": "islam sobuj",
+    "full_name": "shajidul islam sobuj",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 32,
+    "award": ""
+  },
+  {
+    "username": "BGD131",
+    "first_name": "Abeed",
+    "last_name": "Mahmood",
+    "full_name": "Abeed Mahmood",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 33,
+    "award": ""
+  },
+  {
+    "username": "BGD134",
+    "first_name": "Ayman",
+    "last_name": "Taef Swascho",
+    "full_name": "Ayman Taef Swascho",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 34,
+    "award": ""
+  },
+  {
+    "username": "BGD135",
+    "first_name": "Md.",
+    "last_name": "Hasimuzzaman",
+    "full_name": "Md. Hasimuzzaman",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 35,
+    "award": ""
+  },
+  {
+    "username": "BGD136",
+    "first_name": "Abdullah",
+    "last_name": "Al Navan",
+    "full_name": "Abdullah Al Navan",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 36,
+    "award": ""
+  },
+  {
+    "username": "BGD137",
+    "first_name": "MD.",
+    "last_name": "Tasrik Islam",
+    "full_name": "MD. Tasrik Islam",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 37,
+    "award": ""
+  },
+  {
+    "username": "BGD138",
+    "first_name": "Ahnaf",
+    "last_name": "Tahmid",
+    "full_name": "Ahnaf Tahmid",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 38,
+    "award": ""
+  },
+  {
+    "username": "BGD140",
+    "first_name": "Abdullah",
+    "last_name": "Al Ahad Bhuiyan",
+    "full_name": "Abdullah Al Ahad Bhuiyan",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 39,
+    "award": ""
+  },
+  {
+    "username": "BGD142",
+    "first_name": "Sohayel",
+    "last_name": "Mahmud",
+    "full_name": "Sohayel Mahmud",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 40,
+    "award": ""
+  },
+  {
+    "username": "BGD15",
+    "first_name": "Promito",
+    "last_name": "Paul",
+    "full_name": "Promito Paul",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 41,
+    "award": ""
+  },
+  {
+    "username": "BGD23",
+    "first_name": "Ivan",
+    "last_name": "Ahsan",
+    "full_name": "Ivan Ahsan",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 42,
+    "award": ""
+  },
+  {
+    "username": "BGD62",
+    "first_name": "Md",
+    "last_name": "Imteyaz Hossen",
+    "full_name": "Md Imteyaz Hossen",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 43,
+    "award": ""
+  },
+  {
+    "username": "BGD71",
+    "first_name": "Ahanaf",
+    "last_name": "Adib",
+    "full_name": "Ahanaf Adib",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 44,
+    "award": ""
+  },
+  {
+    "username": "BGD72",
+    "first_name": "Sheikh",
+    "last_name": "Barkotullah",
+    "full_name": "Sheikh Barkotullah",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 45,
+    "award": ""
+  },
+  {
+    "username": "BGD74",
+    "first_name": "Shafayet",
+    "last_name": "Islam Ifaz",
+    "full_name": "Shafayet Islam Ifaz",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 46,
+    "award": ""
+  },
+  {
+    "username": "BGD78",
+    "first_name": "Rajdeep",
+    "last_name": "Mohajan",
+    "full_name": "Rajdeep Mohajan",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 47,
+    "award": ""
+  },
+  {
+    "username": "BGD8",
+    "first_name": "Smita",
+    "last_name": "Sarkar",
+    "full_name": "Smita Sarkar",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 48,
+    "award": ""
+  },
+  {
+    "username": "BGD85",
+    "first_name": "Mahiya",
+    "last_name": "Afrin",
+    "full_name": "Mahiya Afrin",
+    "team": "BGD",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 49,
+    "award": ""
+  },
+  {
+    "username": "EGY1",
+    "first_name": "Hazem",
+    "last_name": "Emam",
+    "full_name": "Hazem Emam",
+    "team": "EGY",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 50,
+    "award": ""
+  },
+  {
+    "username": "GBR3",
+    "first_name": "Dynamic",
+    "last_name": "Root",
+    "full_name": "Dynamic Root",
+    "team": "GBR",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 51,
+    "award": ""
+  },
+  {
+    "username": "IND1",
+    "first_name": "Om",
+    "last_name": "Amar",
+    "full_name": "Om Amar",
+    "team": "IND",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 52,
+    "award": ""
+  },
+  {
+    "username": "IND2",
+    "first_name": "Evan",
+    "last_name": "Chen",
+    "full_name": "Evan Chen",
+    "team": "IND",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 53,
+    "award": ""
+  },
+  {
+    "username": "KAZ1",
+    "first_name": "Erzhan",
+    "last_name": "Zhetpis",
+    "full_name": "Erzhan Zhetpis",
+    "team": "KAZ",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 54,
+    "award": ""
+  },
+  {
+    "username": "PAK1",
+    "first_name": "Arman",
+    "last_name": "Hussain",
+    "full_name": "Arman Hussain",
+    "team": "PAK",
+    "scores": {
+      "stars": 0,
+      "nand": 0,
+      "prison": 0
+    },
+    "total": 0,
+    "is_cheater": false,
+    "is_unofficial": false,
+    "rank": 55,
+    "award": ""
+  }
+]
